@@ -1,0 +1,11 @@
+node {
+    stage('Build') {
+        echo 'scripted build'
+    }
+    stage('Test') {
+        echo 'scripted test'
+    }
+    stage('Deploy') {
+        echo 'scripted deploy'
+    }
+}
